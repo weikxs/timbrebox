@@ -21,7 +21,7 @@ dependencies:
     git:
       url: https://github.com/alexmercerind/mpris_service.git
       ref: master
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   youtube_explode_dart: 2.5.3
   timbrebox_core:
     path: ../../packages/timbrebox_core
